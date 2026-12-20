@@ -5,6 +5,7 @@
 - Produzir um dicionário completo Globasa–português brasileiro, de alta qualidade, útil tanto para consulta quanto para uma possível contribuição ao Menalari oficial.
 - Priorizar simplicidade, eficiência e eficácia. Use a solução mais simples que satisfaça o problema; não escreva 1.000 linhas quando 100 resolvem bem.
 - Evitar abstrações, dependências, arquivos e testes desnecessários. Fazer verificações proporcionais à mudança e investigar falhas.
+- Definir um fim claro para cada sprint e para o projeto: concluir o escopo combinado sem prolongar o trabalho com ajustes, verificações ou funcionalidades que não sejam necessários.
 - Preservar alterações do usuário. Não publicar, enviar mensagens ou alterar serviços externos sem instrução explícita.
 - Responder ao usuário em português brasileiro; explicar resultados, limitações e decisões relevantes com clareza.
 

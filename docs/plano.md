@@ -12,4 +12,6 @@ Este plano é provisório. Cada microsprint deve caber em uma sessão, começar 
 6. **Lotes seguintes:** repetir tradução, revisão e validação em lotes rastreáveis, com critérios de conclusão e acompanhamento de cobertura. Preservar trabalho já revisado ao atualizar a fonte oficial.
 7. **Preparação para compartilhamento:** documentar procedência, licença, metodologia, cobertura, limitações, instruções de uso e contribuição. Preparar uma exportação verificável e adequada ao formato solicitado pelo projeto oficial e conferir a publicação no GitHub.
 
+Após concluir o projeto, realizar com o usuário o refinamento das traduções, usando também a versão espanhola da fonte oficial quando disponível. Registrar e investigar divergências de sentido e classe sem presumir que uma das línguas esteja sempre correta; a validação linguística final cabe ao usuário. A triagem e os limites dessa etapa estão em [refinamento.md](refinamento.md).
+
 A ordem pode mudar conforme as respostas e o resultado da investigação. A tradução integral pode exigir muitas microsprints; não há estimativa confiável antes de medir o volume e testar o processo.

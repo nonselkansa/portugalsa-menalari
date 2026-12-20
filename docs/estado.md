@@ -20,7 +20,7 @@ Construir um dicionário simples de Globasa em português e, sobretudo, produzir
 ## Decisões tomadas
 
 - Usar português brasileiro como padrão, registrando variantes de outros países quando forem úteis.
-- Preparar lotes pequenos com fontes e dúvidas; o usuário revisará os verbetes antes de serem marcados como validados.
+- O usuário aprovou cinco lotes de propostas e fará a revisão linguística posteriormente; somente ele poderá marcar verbetes como validados.
 - Usar os arquivos de 500 palavras como apoio, conferindo sua qualidade.
 - Seguir a estrutura documentada pela API quando adequada; se necessário, propor um formato claro e fácil de transformar por ferramentas e IA. Preservar a identificação do verbete para facilitar a integração.
 - Um contato do projeto informou que as traduções são mantidas em Google Sheets e que poderá conceder acesso à planilha após avaliar uma amostra. O objetivo do usuário é concluir o dicionário inteiro antes de apresentar o produto; integração automática não está garantida.
@@ -28,23 +28,48 @@ Construir um dicionário simples de Globasa em português e, sobretudo, produzir
 ## Questões em aberto
 
 - Confirmar o formato de importação de português na planilha oficial e a proveniência das listas de apoio quando necessário.
-- Definir os critérios editoriais e o tamanho dos lotes de tradução. Acompanhar revisão e eventuais divergências sem confundir traduções propostas com validadas.
+- Consolidar os critérios editoriais conforme necessário e acompanhar as divergências sem confundir traduções propostas com validadas.
 
 ## Próxima sessão
 
-Definir critérios editoriais e preparar o primeiro lote de tradução para revisão, visando a tradução integral. Comparar a versão anterior quando for estudar o reaproveitamento do site. Criar validação do formato e revisar os casos em que a fonte oficial mudar.
+Tratar os achados da revisão conforme o fluxo do projeto e continuar a finalização do produto. O refinamento com o usuário ficou para depois da conclusão, em [refinamento.md](refinamento.md). Comparar a versão anterior quando for estudar o reaproveitamento do site.
 
 ## Continuidade e fluxo
 
+- Em 20 de dezembro de 2026, o usuário aprovou iniciar a tradução integral em cinco lotes, com revisão linguística minuciosa posterior por ele. A ordem é a das chaves do retrato standard: lote 1, posições 1–2.026 (`-bol` a `dongwigine`); lote 2, 2.027–4.052 (`dongwipul` a `insan`); lote 3, 4.053–6.078 (`insandukugi` a `meliyen`); lote 4, 6.079–8.103 (`melodi` a `salsa`); lote 5, 8.104–10.128 (`saluba` a `zyaratuyen`).
+- Lote 1 completo em propostas: 2.026 verbetes de `-bol` a `dongwigine`. Os primeiros 100 foram traduzidos manualmente; os 1.926 seguintes, com Google Tradutor a partir de `trans_v2.eng`, em 20 de dezembro de 2026. Todos aguardam revisão do usuário; nenhum foi validado. A tradução automática pode conter erros de sentido, classe ou contexto.
+- Verificação técnica concluída: JSON, hash da fonte, ordem e identidade dos 2.026 slugs e termos, status e preenchimento; nos 1.926 automáticos, quantidades de grupos e traduções conferidas com a fonte. Isso não verifica a qualidade linguística.
+- Lote 2 completo em propostas: 2.026 verbetes de `dongwipul` a `insan`, traduzidos pelo Google Tradutor a partir de `trans_v2.eng`, em 20 de dezembro de 2026. A tradução automática pode conter erros de sentido, classe ou contexto; todos aguardam revisão do usuário.
+- Verificação técnica do lote 2 concluída: hash, ordem e identidade dos slugs e termos, status, fontes, preenchimento e quantidades de grupos e traduções em relação à fonte. Isso não verifica a qualidade linguística.
+- Lote 3 completo em propostas: 2.026 verbetes de `insandukugi` a `meliyen`, traduzidos pelo Google Tradutor a partir de `trans_v2.eng`, em 20 de dezembro de 2026. Em `makaroni`, o campo inglês apresenta erro de separação de classe e significado; a proposta foi feita a partir de `macaroni` e conferida com o espanhol `macarrones`, registrando a divergência. Todos aguardam revisão do usuário; a tradução automática pode conter erros.
+- Verificação técnica do lote 3 concluída: hash, ordem, slugs, termos, status, fontes, preenchimento e quantidades de grupos e traduções em relação à fonte, com a exceção `makaroni` verificada separadamente. A qualidade linguística não foi avaliada.
+- Lote 4 completo em propostas: 2.025 verbetes de `melodi` a `salsa`, traduzidos pelo Google Tradutor a partir de `trans_v2.eng`, em 20 de dezembro de 2026. Em `posjawgu`, a fonte inglesa combina classes e sentidos; a proposta foi ajustada usando também o espanhol. Os rótulos incomuns `v.trr` em `parexangi` e `v.ntr` em `rixoru` e `rujotaycu` foram interpretados como transitivo e intransitivo, respectivamente, e anotados. Todos aguardam revisão do usuário; a tradução automática pode conter erros.
+- Verificação técnica do lote 4 concluída: hash, ordem, slugs, termos, status, fontes, preenchimento e quantidades de grupos e traduções em relação à fonte, com `posjawgu` verificado separadamente e rótulos incomuns registrados. A qualidade linguística não foi avaliada.
+- Lote 5 completo em propostas: 2.025 verbetes de `saluba` a `zyaratuyen`, traduzidos pelo Google Tradutor a partir de `trans_v2.eng`, em 20 de dezembro de 2026. Em `solpulgi`, o rótulo `b.oj` da fonte para formas verbais foi interpretado como verbo transitivo e anotado. Todos aguardam revisão do usuário; a tradução automática pode conter erros.
+- Verificação técnica do lote 5 concluída: hash, ordem, slugs, termos, status, fontes, preenchimento e quantidades de grupos e traduções em relação à fonte. A qualidade linguística não foi avaliada.
+- Os cinco lotes totalizam 10.128 propostas. A comparação inicial com o espanhol permanece **incompleta**: há tradução espanhola em 9.539 verbetes e ela falta em 589. Em 20 de dezembro de 2026, os significados espanhóis foram traduzidos automaticamente pelo Google Tradutor e comparados por sobreposição textual com as propostas em português, sem distinguir classes na comparação. Foram registrados 3.346 candidatos em 2.298 verbetes em `dados/comparacao-espanhol.csv`; são indícios, não divergências confirmadas, pois há sinônimos e erros da tradução automática. O método também não detecta todas as divergências. Foram corrigidos 17 verbetes após conferência pontual de inglês e espanhol e cinco rótulos gramaticais `definitivo` para `definido`; as propostas permanecem sem validação do usuário. A comparação não constitui revisão linguística completa. Próximo passo: examinar os candidatos e demais casos necessários antes de considerar concluída a verificação com espanhol; a validação linguística final será do usuário.
+- Continuação da verificação: mais 54 verbetes receberam correções pontuais após consulta ao inglês e ao espanhol. O CSV identifica esses verbetes como parcialmente corrigidos, sem afirmar que todos os seus candidatos foram resolvidos; os demais permanecem pendentes. O conteúdo do CSV reflete a triagem inicial, e pode incluir falsos positivos e candidatos já alterados. A verificação integral ainda não foi concluída.
+- Critérios iniciais: português brasileiro, classes explícitas, preservação dos sentidos identificáveis na fonte e registro das dúvidas; não presumir equivalência literal de afixos entre idiomas. Estes critérios podem ser ajustados quando necessário ao traduzir.
+
+## Revisão das traduções e da triagem
+
+- Em 20 de dezembro de 2026, a revisão confirmou 10.128 slugs na ordem da fonte, hash correspondente, todos com status `para_revisao` e sem revisão confirmada. O CSV tem 3.346 registros em 2.298 verbetes; `git diff --check` passou.
+- **Médio — classes gramaticais incorretas, corrigido:** os 22 grupos com `animar` foram ajustados para `animado` ou `objeto direto animado`. A verificação confirmou as 22 correções e nenhum rótulo restante com `animar`.
+- **Médio — triagem não reproduzível, corrigido quanto aos candidatos:** foram preservados os insumos recuperados e reconstruídos da sessão e um script local. A execução reproduziu os 3.346 candidatos na mesma ordem, sem acesso ao serviço externo. Não é prova independente da exatidão do estado histórico completo nem da qualidade linguística.
+- **Baixo — controle de andamento incompleto, corrigido quanto ao registro:** o CSV passou a ter uma coluna de decisão por candidato, inicialmente vazia. As 89 situações de correção pontual foram preservadas; decisões individuais serão registradas no refinamento posterior.
+- A investigação de todos os candidatos em espanhol foi adiada por decisão do usuário para a fase posterior descrita em [refinamento.md](refinamento.md); não foi concluída nem é considerada validação linguística.
+- `#correct` verificado em 20 de dezembro de 2026: hash, ordem, slugs, estados, as 22 classes, 3.346 linhas e decisões individuais conferidos; reprodução da triagem e `git diff --check` passaram. Próximo comando recomendado: `#review` das correções.
+- Nova `#review` em 20 de dezembro de 2026: nenhum problema adicional identificado nas correções. Conferidos os 22 rótulos, os 10.128 slugs e estados, o hash da fonte, as 3.346 linhas da triagem, os campos de decisão vazios e as 89 situações de correção pontual; os candidatos não têm identificadores repetidos. A reprodução local e `git diff --check` passaram. A revisão linguística e o exame dos candidatos continuam adiados para a fase de refinamento. Próximo comando recomendado: `#commit`, se o usuário quiser registrar estas alterações.
+
 - `AGENTS.md` define os comandos `#next`, `#approved`, `#review`, `#correct` e `#commit`. A próxima microsprint só deve ser implementada após proposta e aprovação.
 - A microsprint anterior investigou as fontes, preparou o mapeamento e definiu um formato inicial de tradução; não produziu traduções. Em seguida, a microsprint de instruções criou `AGENTS.md` e atualizou a documentação do fluxo entre sessões.
-- Próximo `#next`: analisar esse resultado e propor uma microsprint de critérios editoriais e primeiro lote, delimitando tamanho e revisão. Não iniciar o lote antes da aprovação.
+- A proposta seguinte foi alterada e aprovada pelo usuário: traduzir o primeiro dos cinco lotes, deixando a revisão linguística para depois.
 
 ## Revisão da microsprint de instruções
 
 - Em 20 de dezembro de 2026, foram revisados `AGENTS.md`, documentação, estado do Git e verificação básica dos dados. `AGENTS.md` tem 34 linhas; o mapeamento foi regenerado sem pendências e o JSON de traduções é sintaticamente válido.
 - Achado médio corrigido: as fontes oficiais deixaram de ser ignoradas, conforme a orientação do usuário sobre a licença. As listas de apoio continuam locais e ignoradas; [fontes.md](fontes.md) explica como obtê-las e como reproduzir o mapeamento.
 - Achado baixo corrigido: a descrição das contagens e a continuidade agora refletem a investigação concluída e a microsprint de instruções.
-- O repositório ainda não tem commits; todo o trabalho não ignorado está como arquivo novo. Isso deverá ser considerado no primeiro `#commit`.
+- A base foi registrada no commit `da0d265`.
 - Nova `#review` concluída em 20 de dezembro de 2026: nenhum problema adicional identificado nas correções. Fontes oficiais incluíveis no Git; listas de apoio e mapeamento gerado permanecem ignorados. Script executado sem correspondências pendentes, hashes conferidos e JSON de traduções validado sintaticamente.
-- Próximo passo: `#commit` e, em outra sessão, `#next` para propor a próxima microsprint.
+- A recomendação anterior de `#commit` foi cumprida; a tradução está em andamento conforme a aprovação posterior.
