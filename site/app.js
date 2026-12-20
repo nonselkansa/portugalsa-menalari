@@ -18,9 +18,17 @@ if (!Array.isArray(window.VERBETES)) {
 
   function prioridade(valor, busca) {
     if (valor === busca) return 0;
-    if (valor.startsWith(busca)) return 1;
-    if (valor.includes(busca)) return 2;
-    return Infinity;
+    let posicao = valor.indexOf(busca);
+    let prefixo = false;
+    while (posicao !== -1) {
+      if (posicao === 0 || !/[\p{L}\p{N}]/u.test(valor[posicao - 1])) {
+        const fim = posicao + busca.length;
+        if (fim === valor.length || !/[\p{L}\p{N}]/u.test(valor[fim])) return 1;
+        prefixo = true;
+      }
+      posicao = valor.indexOf(busca, posicao + 1);
+    }
+    return prefixo ? 2 : Infinity;
   }
 
   function buscar() {
