@@ -39,6 +39,14 @@ Propor a próxima microsprint com `#next`. O refinamento com o usuário ficou pa
 - O usuário solicitou a publicação para compartilhar o dicionário por link. Preparado o fluxo do GitHub Pages em `.github/workflows/site.yml`: ele verifica as traduções, gera `site/dados.js` e publica a pasta `site` em atualizações da branch `main`. O link de procedência na página aponta para a documentação versionada no GitHub, disponível também na versão publicada. As traduções permanecem propostas sem validação linguística.
 - A primeira publicação no [GitHub Pages](https://nonselkansa.github.io/portugalsa-menalari/) foi concluída. A página pública respondeu e o SHA-256 de `dados.js` publicado coincidiu com o gerado localmente; isso não constitui teste interativo no navegador nem validação linguística. O fluxo do GitHub Actions apresentou aviso de depreciação do Node.js 20 nas ações, mas concluiu com sucesso.
 
+## Microsprint de conferência da busca publicada
+
+- Aprovada em 20 de dezembro de 2026: testar a busca publicada nas duas direções, incluindo `olá`, `ola`, `salom` e `ar`; investigar `casa`, corrigir problemas relacionados aos testes e registrar os resultados.
+- No navegador, português → Globasa retornou os mesmos cinco verbetes para `olá` e `ola`. Para `ar`, foram 192 resultados, com limite de 100 exibidos e `exhawa` em sexto. Globasa → português retornou quatro resultados para `salom`, com o verbete exato em primeiro.
+- Para `casa`, português → Globasa retornou 22 verbetes: `baytu`, `ogar` e `ogardom` têm `casa` como tradução completa; expressões como `casa de campo` também aparecem, seguidas por prefixos como `casal`, `casamento` e `casaco`. Isso decorre da busca por prefixos documentada, que pode reunir palavras sem relação de sentido. Não foi identificado defeito de implementação nesses exemplos nem alterado o comportamento; uma opção de busca exata poderia ser avaliada em outra microsprint, se desejada.
+- O verificador técnico passou nos 10.128 verbetes; os testes não constituem revisão linguística.
+- `#review`: o escopo, os resultados registrados, a implementação de busca e o diff foram conferidos; nenhum problema adicional identificado. O verificador técnico dos 10.128 verbetes, a sintaxe JavaScript e `git diff --check` passaram. A busca por prefixos continua incluindo resultados sem relação de sentido; os testes não validam linguisticamente as traduções. Próximo comando recomendado: `#commit`, caso o usuário queira registrar a microsprint.
+
 ## Microsprint de verificação do site
 
 - Aprovada em 20 de dezembro de 2026: conferir a busca com e sem acentos nas duas direções, navegação por teclado, tela menor e operação sem rede; corrigir problemas encontrados e registrar os resultados e limitações.
