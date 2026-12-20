@@ -6,3 +6,5 @@ __pycache__/
 .DS_Store
 # Gerado a partir da fonte oficial; recriado pelo script de mapeamento.
 dados/mapeamento-fontes.json
+# Dados compactos do site, gerados a partir das traduções versionadas.
+site/dados.js

@@ -1,8 +1,8 @@
 # Menalari em português
 
-Projeto em planejamento para criar um dicionário Globasa–português simples e preparar traduções que possam ser avaliadas e eventualmente incorporadas pelo projeto oficial de Globasa.
+Dicionário Globasa–português brasileiro para consulta e preparação de traduções que possam ser avaliadas e eventualmente incorporadas pelo projeto oficial de Globasa.
 
-O foco é a qualidade, a rastreabilidade e a utilidade dos dados. O site será uma forma de consultar e demonstrar o trabalho; sua implementação e a tradução serão desenvolvidas em microsprints.
+O foco é a qualidade, a rastreabilidade e a utilidade dos dados. As traduções são propostas, em grande parte automáticas, e aguardam revisão linguística pelo usuário; podem conter erros.
 
 - [Plano de trabalho](docs/plano.md)
 - [Estado do projeto e decisões em aberto](docs/estado.md)
@@ -10,4 +10,14 @@ O foco é a qualidade, a rastreabilidade e a utilidade dos dados. O site será u
 - [Mapeamento entre as fontes](docs/mapeamento.md)
 - [Formato de trabalho da tradução](docs/formato-traducao.md)
 
-O projeto ainda não contém um dicionário traduzido nem um site pronto para publicação.
+## Consulta offline
+
+Com Python 3 instalado, execute na raiz do projeto:
+
+```sh
+python3 scripts/gerar_site.py
+```
+
+O comando verifica as traduções e gera `site/dados.js`, arquivo local ignorado pelo Git. Abra `site/index.html` em um navegador com JavaScript habilitado. A consulta funciona sem internet; links para fontes externas exigem conexão. Após alterar as traduções, execute novamente o comando para atualizar os dados exibidos. Se a verificação falhar, os dados gerados anteriormente serão removidos e será necessário corrigir o erro e gerar novamente. A busca aceita Globasa e português, ignora acentos e exibe até 100 resultados por consulta; refine a busca quando necessário.
+
+A página foi aberta localmente no Firefox pelo usuário. O funcionamento com a rede desconectada, a busca com e sem acentos, a navegação por teclado e a apresentação em telas menores ainda precisam ser conferidos. O site ainda não foi preparado para publicação.
