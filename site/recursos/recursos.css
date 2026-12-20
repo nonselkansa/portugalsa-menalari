@@ -1,0 +1,9 @@
+@import url("../styles.css");
+
+body { width: min(880px, calc(100% - 32px)); margin: 0 auto; padding: 36px 0 80px; line-height: 1.6; overflow-wrap: anywhere; }
+nav { margin-bottom: 28px; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; margin: .7em 0; }
+h2, h3 { line-height: 1.25; margin-top: 1.6em; }
+table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+th, td { border: 1px solid #a9bbae; padding: .35em .6em; text-align: left; }
+blockquote { border-left: 3px solid #a9bbae; margin-left: 0; padding-left: 1em; }

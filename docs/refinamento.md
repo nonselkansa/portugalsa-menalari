@@ -1,6 +1,6 @@
 # Refinamento posterior das traduções
 
-Esta fase será realizada **depois da conclusão do projeto**, com o usuário e o assistente examinando os verbetes suspeitos juntos. Pode ser longa e não impede o avanço do projeto agora. Nenhuma proposta deve ser marcada como validada sem confirmação do usuário.
+O usuário declarou concluída a primeira versão do projeto e definiu a melhoria da qualidade linguística como trabalho contínuo. O usuário e o assistente podem examinar os verbetes suspeitos juntos. Nenhuma proposta deve ser marcada como validada sem confirmação do usuário.
 
 O ponto de partida é [comparacao-espanhol.csv](../dados/comparacao-espanhol.csv): a triagem inicial registrou 3.346 candidatos em 2.298 verbetes. O CSV mantém indícios da comparação inicial, não uma lista de erros confirmados: pode conter sinônimos legítimos, resultados incorretos da tradução automática e casos já alterados. Há 54 verbetes com correções pontuais sinalizadas; isso não significa que todos os candidatos desses verbetes foram resolvidos.
 

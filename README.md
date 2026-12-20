@@ -22,6 +22,19 @@ O comando verifica as traduções e gera `site/dados.js`, arquivo local ignorado
 
 O usuário conferiu no Firefox a busca nas duas direções, com e sem acentos, a navegação por teclado, a apresentação em telas menores e a consulta sem rede. Depois desses testes, a busca foi ajustada para reduzir resultados por trechos no meio de palavras; consultas nas duas direções foram conferidas no site publicado, conforme o [estado do projeto](docs/estado.md).
 
+## Recursos de estudo
+
+O site inclui 20 lições e uma gramática concisa traduzidas para português brasileiro, além do texto da gramática em inglês. Os arquivos Markdown usados estão em `site/recursos/`, junto às páginas HTML geradas com Pandoc 3.14. Para regenerá-las em Bash após alterar os Markdown:
+
+```sh
+nav='<nav lang="pt-BR" aria-label="Navegação"><a href="../index.html">Dicionário</a> · <a href="index.html">Recursos</a></nav>'
+pandoc site/recursos/licoes.md -s -M lang=pt-BR -M 'pagetitle=Globasa — Lições para Iniciantes' --css=recursos.css -B <(printf '%s\n' "$nav") -o site/recursos/licoes.html
+pandoc site/recursos/gramatica.md -s -M lang=en -M 'pagetitle=Concise Reference Grammar' --css=recursos.css -B <(printf '%s\n' "$nav") --toc --toc-depth=2 -o site/recursos/gramatica.html
+pandoc site/recursos/gramatica-pt.md -s -M lang=pt-BR -M 'pagetitle=Gramática concisa de referência' --css=recursos.css -B <(printf '%s\n' "$nav") --toc --toc-depth=2 -o site/recursos/gramatica-pt.html
+```
+
+As lições e a gramática são traduções do material da comunidade Globasa e aguardam avaliação especializada. A origem de cada material está indicada na respectiva página.
+
 ## Publicação
 
 O dicionário pode ser consultado em [Menalari em português](https://nonselkansa.github.io/portugalsa-menalari/).
