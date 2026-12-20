@@ -24,4 +24,6 @@ O usuário conferiu no Firefox a busca nas duas direções, com e sem acentos, a
 
 ## Publicação
 
+O dicionário pode ser consultado em [Menalari em português](https://nonselkansa.github.io/portugalsa-menalari/).
+
 O fluxo `.github/workflows/site.yml` gera os dados a partir das traduções versionadas e publica a pasta `site` no GitHub Pages a cada atualização da branch `main`. A verificação técnica precisa passar antes da publicação. O arquivo gerado `site/dados.js` continua ignorado pelo Git.

@@ -37,6 +37,7 @@ Propor a próxima microsprint com `#next`. O refinamento com o usuário ficou pa
 ## Publicação do site
 
 - O usuário solicitou a publicação para compartilhar o dicionário por link. Preparado o fluxo do GitHub Pages em `.github/workflows/site.yml`: ele verifica as traduções, gera `site/dados.js` e publica a pasta `site` em atualizações da branch `main`. O link de procedência na página aponta para a documentação versionada no GitHub, disponível também na versão publicada. As traduções permanecem propostas sem validação linguística.
+- A primeira publicação no [GitHub Pages](https://nonselkansa.github.io/portugalsa-menalari/) foi concluída. A página pública respondeu e o SHA-256 de `dados.js` publicado coincidiu com o gerado localmente; isso não constitui teste interativo no navegador nem validação linguística. O fluxo do GitHub Actions apresentou aviso de depreciação do Node.js 20 nas ações, mas concluiu com sucesso.
 
 ## Microsprint de verificação do site
 
