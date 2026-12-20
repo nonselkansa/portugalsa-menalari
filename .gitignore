@@ -1,0 +1,8 @@
+# Listas locais de apoio: origem e condições ainda não verificadas.
+fontes/500-palavras-globasa.md
+fontes/500-palavras-globasa-portugues.md
+__pycache__/
+*.pyc
+.DS_Store
+# Gerado a partir da fonte oficial; recriado pelo script de mapeamento.
+dados/mapeamento-fontes.json
