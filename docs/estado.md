@@ -32,10 +32,14 @@ Construir um dicionário simples de Globasa em português e, sobretudo, produzir
 
 ## Próxima sessão
 
-Tratar os achados da revisão conforme o fluxo do projeto e continuar a finalização do produto. O refinamento com o usuário ficou para depois da conclusão, em [refinamento.md](refinamento.md). Comparar a versão anterior quando for estudar o reaproveitamento do site.
+Propor a próxima microsprint com `#next`. O refinamento com o usuário ficou para depois da conclusão, em [refinamento.md](refinamento.md). Comparar a versão anterior quando for estudar o reaproveitamento do site.
 
 ## Continuidade e fluxo
 
+- Microsprint de validação técnica aprovada e implementada em 20 de dezembro de 2026: `scripts/verificar_traducoes.py` verifica estrutura, hash da fonte, slugs, termos, preenchimento e coerência dos estados de revisão; informa também a cobertura. A execução identificou 10.128 propostas `para_revisao`, nenhum verbete não iniciado e nenhum erro técnico. Cópias temporárias com hash, slug, grupo e revisão inválidos foram rejeitadas. A verificação não avalia qualidade linguística nem confirma a autoria da revisão.
+- `#review` da validação técnica em 20 de dezembro de 2026: **médio, corrigido e verificado** — o carregamento JSON aceitava chaves repetidas silenciosamente; em cópia temporária, um slug duplicado passou pela verificação e apenas a última ocorrência foi considerada. A conferência independente não encontrou chaves repetidas nos arquivos atuais de traduções e fonte.
+- `#correct` em 20 de dezembro de 2026: o carregamento passou a rejeitar chaves repetidas nos dois arquivos. Cópias temporárias com slug duplicado, campo aninhado duplicado e campo duplicado na fonte foram rejeitadas; a execução com os dados atuais e `git diff --check` passaram.
+- Nova `#review` em 20 de dezembro de 2026: a correção foi reexaminada e os três casos de chaves duplicadas foram novamente rejeitados. O verificador passou nos 10.128 verbetes atuais e `git diff --check` passou; nenhum problema adicional identificado.
 - Em 20 de dezembro de 2026, o usuário aprovou iniciar a tradução integral em cinco lotes, com revisão linguística minuciosa posterior por ele. A ordem é a das chaves do retrato standard: lote 1, posições 1–2.026 (`-bol` a `dongwigine`); lote 2, 2.027–4.052 (`dongwipul` a `insan`); lote 3, 4.053–6.078 (`insandukugi` a `meliyen`); lote 4, 6.079–8.103 (`melodi` a `salsa`); lote 5, 8.104–10.128 (`saluba` a `zyaratuyen`).
 - Lote 1 completo em propostas: 2.026 verbetes de `-bol` a `dongwigine`. Os primeiros 100 foram traduzidos manualmente; os 1.926 seguintes, com Google Tradutor a partir de `trans_v2.eng`, em 20 de dezembro de 2026. Todos aguardam revisão do usuário; nenhum foi validado. A tradução automática pode conter erros de sentido, classe ou contexto.
 - Verificação técnica concluída: JSON, hash da fonte, ordem e identidade dos 2.026 slugs e termos, status e preenchimento; nos 1.926 automáticos, quantidades de grupos e traduções conferidas com a fonte. Isso não verifica a qualidade linguística.
