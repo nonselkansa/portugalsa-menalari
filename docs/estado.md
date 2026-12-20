@@ -34,6 +34,10 @@ Construir um dicionário simples de Globasa em português e, sobretudo, produzir
 
 Propor a próxima microsprint com `#next`. O refinamento com o usuário ficou para depois da conclusão, em [refinamento.md](refinamento.md). Comparar a versão anterior quando for estudar o reaproveitamento do site.
 
+## Publicação do site
+
+- O usuário solicitou a publicação para compartilhar o dicionário por link. Preparado o fluxo do GitHub Pages em `.github/workflows/site.yml`: ele verifica as traduções, gera `site/dados.js` e publica a pasta `site` em atualizações da branch `main`. O link de procedência na página aponta para a documentação versionada no GitHub, disponível também na versão publicada. As traduções permanecem propostas sem validação linguística.
+
 ## Microsprint de verificação do site
 
 - Aprovada em 20 de dezembro de 2026: conferir a busca com e sem acentos nas duas direções, navegação por teclado, tela menor e operação sem rede; corrigir problemas encontrados e registrar os resultados e limitações.

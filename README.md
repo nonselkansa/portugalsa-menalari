@@ -20,4 +20,8 @@ python3 scripts/gerar_site.py
 
 O comando verifica as traduções e gera `site/dados.js`, arquivo local ignorado pelo Git. Abra `site/index.html` em um navegador com JavaScript habilitado. A consulta funciona sem internet; links para fontes externas exigem conexão. Após alterar as traduções, execute novamente o comando para atualizar os dados exibidos. Se a verificação falhar, os dados gerados anteriormente serão removidos e será necessário corrigir o erro e gerar novamente. A busca aceita Globasa e português, ignora acentos e encontra palavras ou seus prefixos no início de cada palavra. Correspondências completas precedem prefixos; são exibidos até 100 resultados por consulta.
 
-O usuário conferiu no Firefox a busca nas duas direções, com e sem acentos, a navegação por teclado, a apresentação em telas menores e a consulta sem rede. Depois desses testes, a busca foi ajustada para reduzir resultados por trechos no meio de palavras; essa alteração ainda não foi conferida no navegador. O site ainda não foi preparado para publicação.
+O usuário conferiu no Firefox a busca nas duas direções, com e sem acentos, a navegação por teclado, a apresentação em telas menores e a consulta sem rede. Depois desses testes, a busca foi ajustada para reduzir resultados por trechos no meio de palavras; essa alteração ainda não foi conferida no navegador.
+
+## Publicação
+
+O fluxo `.github/workflows/site.yml` gera os dados a partir das traduções versionadas e publica a pasta `site` no GitHub Pages a cada atualização da branch `main`. A verificação técnica precisa passar antes da publicação. O arquivo gerado `site/dados.js` continua ignorado pelo Git.
