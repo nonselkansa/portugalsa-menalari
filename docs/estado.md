@@ -1,5 +1,10 @@
 # Estado do projeto
 
+## Revisão das dúvidas com Luna
+
+O usuário definiu `#duvida` para apresentar e explicar a próxima dúvida e `#resolvido` para registrar e aplicar sua decisão. O andamento fica em [revisao-duvidas.md](revisao-duvidas.md). `belopul` foi explicado e aguarda decisão; ainda não foi validado. `#next` continua reservado à proposta de microsprints.
+
+
 Atualizado em 20 de dezembro de 2026.
 
 ## Objetivo
@@ -124,7 +129,7 @@ Propor a próxima microsprint com `#next`. O refinamento com o usuário ficou pa
 - `#correct` verificado em 20 de dezembro de 2026: hash, ordem, slugs, estados, as 22 classes, 3.346 linhas e decisões individuais conferidos; reprodução da triagem e `git diff --check` passaram. Próximo comando recomendado: `#review` das correções.
 - Nova `#review` em 20 de dezembro de 2026: nenhum problema adicional identificado nas correções. Conferidos os 22 rótulos, os 10.128 slugs e estados, o hash da fonte, as 3.346 linhas da triagem, os campos de decisão vazios e as 89 situações de correção pontual; os candidatos não têm identificadores repetidos. A reprodução local e `git diff --check` passaram. A revisão linguística e o exame dos candidatos continuam adiados para a fase de refinamento. Próximo comando recomendado: `#commit`, se o usuário quiser registrar estas alterações.
 
-- `AGENTS.md` define os comandos `#next`, `#approved`, `#review`, `#correct` e `#commit`. A próxima microsprint só deve ser implementada após proposta e aprovação.
+- `AGENTS.md` define os comandos de revisão de dúvidas e os comandos de microsprint `#next`, `#approved`, `#review`, `#correct` e `#commit`. Uma microsprint só deve ser implementada após proposta e aprovação.
 - A microsprint anterior investigou as fontes, preparou o mapeamento e definiu um formato inicial de tradução; não produziu traduções. Em seguida, a microsprint de instruções criou `AGENTS.md` e atualizou a documentação do fluxo entre sessões.
 - A proposta seguinte foi alterada e aprovada pelo usuário: traduzir o primeiro dos cinco lotes, deixando a revisão linguística para depois.
 

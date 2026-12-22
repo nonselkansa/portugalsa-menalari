@@ -9,6 +9,14 @@
 - Preservar alterações do usuário. Não publicar, enviar mensagens ou alterar serviços externos sem instrução explícita.
 - Responder ao usuário em português brasileiro; explicar resultados, limitações e decisões relevantes com clareza.
 
+## Revisão das dúvidas com Luna
+
+- `#duvida`: ler o estado e o registro de decisões, conferir a base atual e apresentar uma entrada com dúvida ainda aberta. Explicar em linguagem simples o problema concreto, as referências pertinentes e, quando possível, uma solução sugerida; distinguir erros de falsos alertas. Aguardar a decisão do usuário. Se já houver uma entrada apresentada e ainda não resolvida, retomá-la.
+- `#resolvido`: usar a solução dada pelo usuário para resolver a dúvida da entrada atual. Se a solução ou o alcance forem ambíguos, perguntar antes de alterar. Aplicar a decisão pertinente em `dados/traducoes.json`, conferir a alteração e registrar o slug, a dúvida, a decisão, as fontes consultadas e a data em `docs/revisao-duvidas.md`. Registrar também quando a decisão for manter o texto. Marcar como resolvida apenas a dúvida efetivamente decidida; não presumir que todo o verbete foi validado. Informar o resultado e aguardar o próximo comando.
+- Após a entrada atual, percorrer as linhas com `Execução = Consultar` em `dados/execucao-auditoria.csv` desde o começo, na ordem do arquivo. Em seguida, percorrer `dados/segunda-auditoria.csv` com `Recomendação = Consultar`, `dados/execucao-segunda-auditoria.csv` com `Execução = Consultar` e as dúvidas do JSON, na ordem de cada fonte. Identificar a origem e evitar reapresentar a mesma dúvida já resolvida, inclusive quando aparecer em mais de uma fonte. Um verbete pode ter mais de uma dúvida. Conferir os registros anteriores e eventuais decisões existentes antes de apresentá-lo. Se uma fonte ou o estado estiver inconsistente, explicar e pedir esclarecimento em vez de presumir que a fila terminou.
+- Manter em `docs/revisao-duvidas.md` a entrada atual, as decisões e o próximo ponto de retomada, identificados por slug e origem, não por número de linha. Criar o arquivo quando necessário. Não considerar resolvida uma entrada apenas por ter sido explicada. O ritmo de cerca de cinco palavras por sessão é uma referência flexível, sem limite obrigatório.
+- Não editar a base simultaneamente com o revisor desktop ou outro gravador. Preservar alterações existentes e os registros históricos das auditorias; não alterar retratos oficiais.
+
 ## Comandos de microsprint
 
 - `#next`: ler este arquivo, `docs/estado.md`, `docs/plano.md` e os demais documentos pertinentes; verificar o estado do Git e as alterações existentes. Analisar o que foi feito na microsprint anterior e propor uma microsprint pequena, com objetivo, escopo e critérios de conclusão. Apresentá-la ao usuário para aprovação e parar antes de implementar.
