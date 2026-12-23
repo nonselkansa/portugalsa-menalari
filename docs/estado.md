@@ -2,10 +2,39 @@
 
 ## Revisão das dúvidas com Luna
 
-O usuário definiu `#duvida` para apresentar e explicar a próxima dúvida e `#resolvido` para registrar e aplicar sua decisão. O andamento fica em [revisao-duvidas.md](revisao-duvidas.md). `belopul` foi explicado e aguarda decisão; ainda não foi validado. `#next` continua reservado à proposta de microsprints.
+O usuário definiu `#duvida` para apresentar e explicar a próxima dúvida e `#resolvido` para registrar e aplicar sua decisão. O andamento fica em [revisao-duvidas.md](revisao-duvidas.md). Foram registradas decisões até `altopul`; a próxima entrada é `amarali`. As dúvidas decididas não implicam validação integral dos verbetes. `#next` continua reservado à proposta de microsprints.
 
+## Execução da segunda auditoria concluída
 
-Atualizado em 20 de dezembro de 2026.
+O usuário autorizou aplicar os 480 candidatos após conferência individual com inglês, esperanto e espanhol. Foram alterados 443 verbetes (83 correções e 360 melhorias) em 467 grupos. As 368 dúvidas anteriores ficaram intactas. Outras 37 ficaram para consulta, sendo 28 sem espanhol, 7 sem advérbio em espanhol e 2 por questões gramaticais. O [registro de execução](../dados/execucao-segunda-auditoria.csv) apresenta as decisões e referências.
+
+Os 10.128 verbetes seguem em `para_revisao`. A reversão em memória reproduziu o hash anterior. Passaram as verificações técnicas de traduções e triagem, a geração local do site e 16 testes da busca com DOM simulado. Sem publicação.
+
+## Segunda auditoria concluída
+
+O usuário aprovou reexaminar os 6.106 verbetes mantidos antes da revisão individual no aplicativo. A [segunda passagem](segunda-auditoria.md) registrou [por slug](../dados/segunda-auditoria.csv) 91 propostas de correção, 389 melhorias, 47 consultas e 5.579 verbetes sem ajuste identificado. Nenhuma alteração linguística nesta etapa. A comparação semântica detalhada foi seletiva. Há 395 verbetes sem espanhol neste conjunto.
+
+Conferidos os 7.300 grupos, referências disponíveis, releitura do CSV e cobertura dos 10.128 slugs sem sobreposição com a execução anterior. O verificador técnico passou. Todos continuam em `para_revisao`.
+
+## Execução da auditoria integral
+
+O usuário autorizou alterar os 3.934 candidatos após conferir cada verbete com inglês, esperanto e espanhol, reservando as 88 consultas e novas dúvidas. Passagem concluída. O [registro por slug](../dados/execucao-auditoria.csv) compara o português antes e depois e contém as três referências e o motivo das pendências.
+
+Foram alterados 3.701 verbetes em 4.371 grupos, com esclarecimentos em 29 rótulos. Permanecem intactas 321 consultas, das quais 88 originais, 185 sem espanhol e 48 novas dúvidas. Os 6.106 marcados para manutenção também foram preservados. Todos seguem em `para_revisao`. O [relatório por lote](auditoria-integral.md) descreve o alcance da conferência por IA.
+
+Passaram os verificadores de traduções e da triagem histórica, a comparação por slug com a base anterior e a geração local do site. A busca por “esperar” retornou `gitay`, `intizar` e `onxala` tanto em português quanto nas duas direções. Sem publicação.
+
+## Auditoria integral anterior à execução
+
+O usuário autorizou a auditoria dos 10.128 verbetes, incluindo o piloto, com apoio do esperanto sempre que disponível. A [primeira passagem integral](auditoria-integral.md) está documentada no [CSV](../dados/auditoria-integral.csv). Há 2.125 recomendações de correção, 1.809 de melhoria, 88 consultas e 6.106 indicações de manutenção. A leitura em lotes usou glosas compactadas e confronto automático das classes com o esperanto em 10.125 verbetes. A comparação semântica detalhada entre línguas foi seletiva.
+
+Conferidos os 10.128 slugs, os grupos portugueses, a cobertura das referências e a inclusão do piloto. O verificador técnico passou. Todos seguem em `para_revisao`. A primeira passagem gerou as recomendações que orientaram a execução acima.
+
+## Piloto de auditoria linguística
+
+O [piloto de 100 verbetes](auditoria-piloto.md) foi concluído sobre a base `dc37062`. Nos 153 grupos examinados, a comparação usou inglês e esperanto nos 100 verbetes e espanhol em 96. A seleção intencional não permite extrapolar proporções. Por verbete, são 40 recomendações de correção, 23 de melhoria, 8 dúvidas e 29 recomendações de manutenção.
+
+Os 100 slugs únicos, os grupos atuais, a ordem das classes nas propostas e a correspondência com o quadro de fontes foram conferidos no piloto. As decisões foram reaproveitadas na auditoria integral.
 
 ## Objetivo
 
@@ -51,7 +80,7 @@ Nova `#review` dos recursos: as três correções foram comparadas com o texto d
 
 ## Próxima sessão
 
-Propor a próxima microsprint com `#next`. O refinamento com o usuário ficou para depois da conclusão, em [refinamento.md](refinamento.md). Comparar a versão anterior quando for estudar o reaproveitamento do site.
+Para o aplicativo de revisão individual planejado com o Terra, usar o português atual do JSON e associar os registros por slug. A [segunda auditoria](segunda-auditoria.md#uso-na-revisão-individual) indica como localizar as 405 consultas para avaliar em conjunto. Nas duas execuções, 213 candidatos ficaram reservados por falta de espanhol. Ver também [refinamento.md](refinamento.md).
 
 ## Publicação do site
 
