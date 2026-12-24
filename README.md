@@ -1,4 +1,4 @@
-# Menalari em português
+# portugalsali-menalari
 
 Dicionário Globasa–português brasileiro para consulta e preparação de traduções que possam ser avaliadas e eventualmente incorporadas pelo projeto oficial de Globasa.
 
@@ -37,6 +37,6 @@ As lições e a gramática são traduções do material da comunidade Globasa e 
 
 ## Publicação
 
-O dicionário pode ser consultado em [Menalari em português](https://nonselkansa.github.io/portugalsa-menalari/).
+O dicionário pode ser consultado em [portugalsali-menalari](https://nonselkansa.github.io/portugalsali-menalari/).
 
 O fluxo `.github/workflows/site.yml` gera os dados a partir das traduções versionadas e publica a pasta `site` no GitHub Pages a cada atualização da branch `main`. A verificação técnica precisa passar antes da publicação. O arquivo gerado `site/dados.js` continua ignorado pelo Git.
